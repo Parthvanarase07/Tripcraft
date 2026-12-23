@@ -1,0 +1,448 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   TRIPCRAFT - MAIN THEME
+========================================= */
+
+.tripcraft-planner {
+  --tc-forest: #315c4c;
+  --tc-dark: #244638;
+  --tc-ink: #263b32;
+  --tc-line: #e4eae3;
+
+  color: var(--tc-ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.tripcraft-planner * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.tripcraft-intro {
+  padding: 1.4rem 1.5rem 1.6rem;
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(circle at 88% 10%, #e3eee2 0, transparent 35%),
+    linear-gradient(120deg, #f8f8f1, #f0f5ed);
+  border: 1px solid #e8eee5;
+}
+
+.tripcraft-title {
+  color: var(--tc-ink);
+  font-family: 'Manrope', sans-serif;
+  letter-spacing: -0.04em;
+}
+
+/* =========================================
+   FORM AND RESULT CARDS
+========================================= */
+
+.tripcraft-form,
+.tripcraft-result,
+.tripcraft-saved-card {
+  border-color: var(--tc-line) !important;
+  border-radius: 1.35rem !important;
+  box-shadow: 0 12px 34px rgba(38, 59, 50, 0.055) !important;
+}
+
+.tripcraft-form {
+  background: #fffefa !important;
+}
+
+.tripcraft-form label {
+  color: #42564b !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.tripcraft-form input,
+.tripcraft-form textarea {
+  border-color: #dce5dc !important;
+  border-radius: 0.85rem !important;
+  background: #fcfdf9;
+  color: var(--tc-ink);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tripcraft-form input:focus,
+.tripcraft-form textarea:focus {
+  border-color: #719681 !important;
+  box-shadow: 0 0 0 4px rgba(113, 150, 129, 0.14) !important;
+  background: #fff;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.tripcraft-primary-button,
+.tripcraft-save-button {
+  background: var(--tc-forest) !important;
+  border-radius: 0.9rem !important;
+  box-shadow: 0 5px 12px rgba(49, 92, 76, 0.16);
+  transition:
+    transform 0.2s,
+    background 0.2s,
+    box-shadow 0.2s !important;
+}
+
+.tripcraft-primary-button:hover,
+.tripcraft-save-button:hover {
+  background: var(--tc-dark) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(49, 92, 76, 0.2);
+}
+
+/* =========================================
+   ITINERARY RESULT SECTION
+========================================= */
+
+.tripcraft-result {
+  background: #fffefa !important;
+}
+
+.tripcraft-result-header {
+  background: linear-gradient(115deg, #edf4eb, #f7f7f0) !important;
+  border-color: var(--tc-line) !important;
+}
+
+.tripcraft-result-header h3 {
+  color: var(--tc-ink) !important;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* =========================================
+   ITINERARY DISPLAY CONTROLS
+========================================= */
+
+.ai-itinerary-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--tc-line);
+  background: #fbfcf8;
+}
+
+.ai-itinerary-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: #64746a;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ai-itinerary-controls select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #dce5dc;
+  border-radius: 0.75rem;
+  background: #fff;
+  padding: 0.65rem 0.7rem;
+  color: var(--tc-ink);
+  font: inherit;
+}
+
+.ai-itinerary-controls select:focus {
+  outline: none;
+  border-color: #719681;
+  box-shadow: 0 0 0 3px rgba(113, 150, 129, 0.14);
+}
+
+/* =========================================
+   ITINERARY BODY
+========================================= */
+
+.tripcraft-result-body {
+  scrollbar-color: #c7d7c9 #f5f7f2;
+  scrollbar-width: thin;
+}
+
+/* =========================================
+   MARKDOWN ITINERARY STYLING
+========================================= */
+
+.ai-itinerary {
+  --itinerary-accent: #47765c;
+
+  color: #506158;
+  font-size: 15px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* Font sizes */
+
+.ai-itinerary--small {
+  font-size: 13px;
+}
+
+.ai-itinerary--medium {
+  font-size: 15px;
+}
+
+.ai-itinerary--large {
+  font-size: 17px;
+}
+
+/* Accent colour themes */
+
+.ai-itinerary--emerald {
+  --itinerary-accent: #47765c;
+}
+
+.ai-itinerary--blue {
+  --itinerary-accent: #477b91;
+}
+
+.ai-itinerary--violet {
+  --itinerary-accent: #80709b;
+}
+
+/* Headings */
+
+.ai-itinerary h1,
+.ai-itinerary h2,
+.ai-itinerary h3,
+.ai-itinerary h4 {
+  color: #2d4438;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.7rem;
+}
+
+.ai-itinerary h1 {
+  font-size: 1.8em;
+  margin-top: 0;
+}
+
+.ai-itinerary h2 {
+  font-size: 1.42em;
+  padding: 0.7rem 0.9rem;
+  background: #f0f5ee;
+  border-left: 4px solid var(--itinerary-accent);
+  border-radius: 0 0.75rem 0.75rem 0;
+}
+
+.ai-itinerary h3 {
+  font-size: 1.15em;
+  color: #3f6650;
+}
+
+/* Paragraphs */
+
+.ai-itinerary p {
+  margin: 0.65rem 0 1rem;
+}
+
+/* Lists */
+
+.ai-itinerary ul,
+.ai-itinerary ol {
+  margin: 0.65rem 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.ai-itinerary li {
+  margin-bottom: 0.45rem;
+  padding-left: 0.15rem;
+}
+
+.ai-itinerary li::marker {
+  color: var(--itinerary-accent);
+}
+
+/* Bold text and links */
+
+.ai-itinerary strong {
+  color: #304a3b;
+  font-weight: 700;
+}
+
+.ai-itinerary a {
+  color: var(--itinerary-accent);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+/* Horizontal divider */
+
+.ai-itinerary hr {
+  margin: 1.4rem 0;
+  border: 0;
+  border-top: 1px solid var(--tc-line);
+}
+
+/* Blockquotes */
+
+.ai-itinerary blockquote {
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--itinerary-accent);
+  border-radius: 0 0.8rem 0.8rem 0;
+  background: #f5f7f1;
+}
+
+/* Tables */
+
+.ai-itinerary table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1.1rem 0;
+  border: 1px solid var(--tc-line);
+  border-radius: 0.8rem;
+}
+
+.ai-itinerary th,
+.ai-itinerary td {
+  border-bottom: 1px solid var(--tc-line);
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  min-width: 110px;
+}
+
+.ai-itinerary th {
+  background: #edf3eb;
+  color: #304a3b;
+  font-weight: 700;
+}
+
+.ai-itinerary tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Inline code */
+
+.ai-itinerary code {
+  border-radius: 0.3rem;
+  background: #eef2ec;
+  padding: 0.12rem 0.3rem;
+  font-size: 0.9em;
+}
+
+/* =========================================
+   TIMELINE LAYOUT
+========================================= */
+
+.ai-itinerary--timeline h2,
+.ai-itinerary--timeline h3 {
+  border-left: 3px solid var(--itinerary-accent);
+  padding-left: 0.85rem;
+}
+
+/* =========================================
+   COMPACT LAYOUT
+========================================= */
+
+.ai-itinerary--compact {
+  line-height: 1.5;
+}
+
+.ai-itinerary--compact h1,
+.ai-itinerary--compact h2,
+.ai-itinerary--compact h3 {
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.ai-itinerary--compact p {
+  margin: 0.35rem 0 0.65rem;
+}
+
+/* =========================================
+   SAVED ITINERARY CARDS
+========================================= */
+
+.tripcraft-saved-card {
+  background: #fffefa !important;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s !important;
+}
+
+.tripcraft-saved-card:hover {
+  transform: translateY(-3px);
+  border-color: #c7d8c8 !important;
+  box-shadow: 0 16px 35px rgba(38, 59, 50, 0.09) !important;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.tripcraft-planner button:focus-visible {
+  outline: 3px solid rgba(91, 139, 105, 0.35);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes tc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tripcraft-result,
+.tripcraft-form,
+.tripcraft-saved-card {
+  animation: tc-rise 0.45s ease both;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 640px) {
+  .tripcraft-intro {
+    padding: 1.1rem;
+    border-radius: 1.1rem;
+  }
+
+  .ai-itinerary-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .tripcraft-result-body {
+    max-height: none !important;
+  }
+
+  .ai-itinerary {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .tripcraft-planner * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
