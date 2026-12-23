@@ -58,7 +58,8 @@ tripcraft/
     ├── src/main/resources/
     │   └── application.properties
     └── pom.xml
-'''
+```
+
 ## 🔑 Environment Variables
 
 Set these environment variables before running the backend:
@@ -75,77 +76,80 @@ Set these environment variables before running the backend:
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
-```bash
-git clone https://github.com/Parthvanarase07/TripCraft.git
-cd TripCraft
-2. Run the Backend
-Bash
-cd backend
+
+    git clone https://github.com/Parthvanarase07/TripCraft.git
+    cd TripCraft
+
+### 2. Run the Backend
+
+    cd backend
+
 Set your environment variables:
 
-PowerShell (Windows):
+* **PowerShell (Windows):**
 
-PowerShell
-$env:MONGODB_URI="your_mongodb_uri"
-$env:GEMINI_API_KEY="your_gemini_api_key"
-$env:JWT_SECRET="your_32_byte_minimum_secret_key"
-macOS / Linux:
+      $env:MONGODB_URI="your_mongodb_uri"
+      $env:GEMINI_API_KEY="your_gemini_api_key"
+      $env:JWT_SECRET="your_32_byte_minimum_secret_key"
 
-Bash
-export MONGODB_URI="your_mongodb_uri"
-export GEMINI_API_KEY="your_gemini_api_key"
-export JWT_SECRET="your_32_byte_minimum_secret_key"
-Start the Spring Boot server (runs on http://localhost:8080):
+* **macOS / Linux:**
 
-Bash
-./mvnw spring-boot:run
-(On Windows PowerShell/CMD, use .\mvnw.cmd spring-boot:run.)
+      export MONGODB_URI="your_mongodb_uri"
+      export GEMINI_API_KEY="your_gemini_api_key"
+      export JWT_SECRET="your_32_byte_minimum_secret_key"
 
-3. Run the Frontend
+Start the Spring Boot server (runs on `http://localhost:8080`):
+
+    ./mvnw spring-boot:run
+
+*(On Windows PowerShell/CMD, use `.\mvnw.cmd spring-boot:run`.)*
+
+### 3. Run the Frontend
+
 Open a second terminal:
 
-Bash
-cd frontend
-npm install
-npm run dev
-The Vite dev server runs on http://localhost:5173 and proxies /api requests to http://localhost:8080.
+    cd frontend
+    npm install
+    npm run dev
 
-📡 API Endpoints
-Health & Auth
-GET /api/health — Check backend status
+The Vite dev server runs on `http://localhost:5173` and proxies `/api` requests to `http://localhost:8080`.
 
-POST /api/auth/register — Create a new user account
+---
 
-POST /api/auth/login — Authenticate and receive a JWT
+## 📡 API Endpoints
 
-GET /api/auth/me — Get the current authenticated user's profile
+### Health & Auth
 
-Trips (JWT Required)
-GET /api/trips — List all trips for the logged-in user
+* `GET /api/health` — Check backend status
+* `POST /api/auth/register` — Create a new user account
+* `POST /api/auth/login` — Authenticate and receive a JWT
+* `GET /api/auth/me` — Get the current authenticated user's profile
 
-POST /api/trips — Create a new trip
+### Trips *(JWT Required)*
 
-DELETE /api/trips/{id} — Delete a trip
+* `GET /api/trips` — List all trips for the logged-in user
+* `POST /api/trips` — Create a new trip
+* `DELETE /api/trips/{id}` — Delete a trip
 
-AI & Saved Itineraries (JWT Required)
-POST /api/ai/itinerary — Generate a day-by-day itinerary with Gemini AI
+### AI & Saved Itineraries *(JWT Required)*
 
-GET /api/itineraries — List saved itineraries (newest first)
+* `POST /api/ai/itinerary` — Generate a day-by-day itinerary with Gemini AI
+* `GET /api/itineraries` — List saved itineraries (newest first)
+* `POST /api/itineraries` — Save an itinerary
+* `DELETE /api/itineraries/{id}` — Delete a saved itinerary
 
-POST /api/itineraries — Save an itinerary
+---
 
-DELETE /api/itineraries/{id} — Delete a saved itinerary
+## 🗺️ Roadmap
 
-🗺️ Roadmap
-[ ] 🖼️ Destination image carousels powered by Unsplash API
+- [ ] 🖼️ Destination image carousels powered by Unsplash API
+- [ ] ✏️ Edit existing trips and add confirmation modals
+- [ ] 📄 Export / print saved itineraries as PDF
+- [ ] 🔒 Stricter DTO Bean Validation & `/api/auth/me` route protection
+- [ ] 🧪 Expanded unit & integration tests
 
-[ ] ✏️ Edit existing trips and add confirmation modals
+---
 
-[ ] 📄 Export / print saved itineraries as PDF
+## 📄 License
 
-[ ] 🔒 Stricter DTO Bean Validation & /api/auth/me route protection
-
-[ ] 🧪 Expanded unit & integration tests
-
-📄 License
 This project is open source and available under the MIT License.
