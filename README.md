@@ -58,7 +58,7 @@ tripcraft/
     ├── src/main/resources/
     │   └── application.properties
     └── pom.xml
-    
+'''
 ## 🔑 Environment Variables
 
 Set these environment variables before running the backend:
